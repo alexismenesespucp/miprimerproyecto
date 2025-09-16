@@ -1,0 +1,6 @@
+C:\Users\alexis-pc\Downloads\Sesion01-06M1\MiFirstSolution\MiFirstProject\MiFirstProject\x64\Debug\MiFirstProject.vcxproj.AssemblyReference.cache
+C:\Users\alexis-pc\Downloads\Sesion01-06M1\MiFirstSolution\MiFirstProject\MiFirstProject\x64\Debug\MiFirstProject.MyForm.resources
+C:\Users\alexis-pc\Downloads\Sesion01-06M1\MiFirstSolution\MiFirstProject\MiFirstProject\x64\Debug\MiFirstProject.vcxproj.GenerateResource.cache
+C:\Users\alexis-pc\Downloads\Sesion01-06M1\miprimerproyecto\MiFirstProject\x64\Debug\MiFirstProject.vcxproj.AssemblyReference.cache
+C:\Users\alexis-pc\Downloads\Sesion01-06M1\miprimerproyecto\MiFirstProject\x64\Debug\MiFirstProject.MyForm.resources
+C:\Users\alexis-pc\Downloads\Sesion01-06M1\miprimerproyecto\MiFirstProject\x64\Debug\MiFirstProject.vcxproj.GenerateResource.cache
